@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)https://texteditor.co/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>.ace_prompt_container {    max-width: 600px;    width: 100%;    margin: 20px auto;    padding: 3px;    background: white;    border-radius: 2px;    box-shadow: 0px 2px 3px 0px #555;}</style><style>#ace_settingsmenu, #kbshortcutmenu {background-color: #F7F7F7;color: black;box-shadow: -5px 4px 5px rgba(126, 126, 126, 0.55);padding: 1em 0.5em 2em 1em;overflow: auto;position: absolute;margin: 0;bottom: 0;right: 0;top: 0;z-index: 9991;cursor: default;}.ace_dark #ace_settingsmenu, .ace_dark #kbshortcutmenu {box-shadow: -20px 10px 25px rgba(126, 126, 126, 0.25);background-color: rgba(255, 255, 255, 0.6);color: black;}.ace_optionsMenuEntry:hover {background-color: rgba(100, 100, 100, 0.1);transition: all 0.3s}.ace_closeButton {background: rgba(245, 146, 146, 0.5);border: 1px solid #F48A8A;border-radius: 50%;padding: 7px;position: absolute;right: -8px;top: -8px;z-index: 100000;}.ace_closeButton{background: rgba(245, 146, 146, 0.9);}.ace_optionsMenuKey {color: darkslateblue;font-weight: bold;}.ace_optionsMenuCommand {color: darkcyan;font-weight: normal;}.ace_optionsMenuEntry input, .ace_optionsMenuEntry button {vertical-align: middle;}.ace_optionsMenuEntry button[ace_selected_button=true] {background: #e7e7e7;box-shadow: 1px 0px 2px 0px #adadad inset;border-color: #adadad;}.ace_optionsMenuEntry button {background: white;border: 1px solid lightgray;margin: 0px;}.ace_optionsMenuEntry button:hover{background: #f0f0f0;}</style><style>.ace_snippet-marker {    -moz-box-sizing: border-box;    box-sizing: border-box;    background: rgba(194, 193, 208, 0.09);    border: 1px dotted rgba(211, 208, 235, 0.62);    position: absolute;}</style><style id="autocompletion.css">.ace_editor.ace_autocomplete .ace_marker-layer .ace_active-line {    background-color: #CAD6FA;    z-index: 1;}.ace_dark.ace_editor.ace_autocomplete .ace_marker-layer .ace_active-line {    background-color: #3a674e;}.ace_editor.ace_autocomplete .ace_line-hover {    border: 1px solid #abbffe;    margin-top: -1px;    background: rgba(233,233,253,0.4);    position: absolute;    z-index: 2;}.ace_dark.ace_editor.ace_autocomplete .ace_line-hover {    border: 1px solid rgba(109, 150, 13, 0.8);    background: rgba(58, 103, 78, 0.62);}.ace_completion-meta {    opacity: 0.5;    margin: 0.9em;}.ace_completion-message {    color: blue;}.ace_editor.ace_autocomplete .ace_completion-highlight{    color: #2d69c7;}.ace_dark.ace_editor.ace_autocomplete .ace_completion-highlight{    color: #93ca12;}.ace_editor.ace_autocomplete {    width: 300px;    z-index: 200000;    border: 1px lightgray solid;    position: fixed;    box-shadow: 2px 3px 5px rgba(0,0,0,.2);    line-height: 1.4;    background: #fefefe;    color: #111;}.ace_dark.ace_editor.ace_autocomplete {    border: 1px #484747 solid;    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.51);    line-height: 1.4;    background: #25282c;    color: #c1c1c1;}
+/*# sourceURL=ace/css/autocompletion.css */</style><style id="ace-chrome">.ace-chrome .ace_gutter {background: #ebebeb;color: #333;overflow : hidden;}.ace-chrome .ace_print-margin {width: 1px;background: #e8e8e8;}.ace-chrome {background-color: #FFFFFF;color: black;}.ace-chrome .ace_cursor {color: black;}.ace-chrome .ace_invisible {color: rgb(191, 191, 191);}.ace-chrome .ace_constant.ace_buildin {color: rgb(88, 72, 246);}.ace-chrome .ace_constant.ace_language {color: rgb(88, 92, 246);}.ace-chrome .ace_constant.ace_library {color: rgb(6, 150, 14);}.ace-chrome .ace_invalid {background-color: rgb(153, 0, 0);color: white;}.ace-chrome .ace_fold {}.ace-chrome .ace_support.ace_function {color: rgb(60, 76, 114);}.ace-chrome .ace_support.ace_constant {color: rgb(6, 150, 14);}.ace-chrome .ace_support.ace_type,.ace-chrome .ace_support.ace_class.ace-chrome .ace_support.ace_other {color: rgb(109, 121, 222);}.ace-chrome .ace_variable.ace_parameter {font-style:italic;color:#FD971F;}.ace-chrome .ace_keyword.ace_operator {color: rgb(104, 118, 135);}.ace-chrome .ace_comment {color: #236e24;}.ace-chrome .ace_comment.ace_doc {color: #236e24;}.ace-chrome .ace_comment.ace_doc.ace_tag {color: #236e24;}.ace-chrome .ace_constant.ace_numeric {color: rgb(0, 0, 205);}.ace-chrome .ace_variable {color: rgb(49, 132, 149);}.ace-chrome .ace_xml-pe {color: rgb(104, 104, 91);}.ace-chrome .ace_entity.ace_name.ace_function {color: #0000A2;}.ace-chrome .ace_heading {color: rgb(12, 7, 255);}.ace-chrome .ace_list {color:rgb(185, 6, 144);}.ace-chrome .ace_marker-layer .ace_selection {background: rgb(181, 213, 255);}.ace-chrome .ace_marker-layer .ace_step {background: rgb(252, 255, 0);}.ace-chrome .ace_marker-layer .ace_stack {background: rgb(164, 229, 101);}.ace-chrome .ace_marker-layer .ace_bracket {margin: -1px 0 0 -1px;border: 1px solid rgb(192, 192, 192);}.ace-chrome .ace_marker-layer .ace_active-line {background: rgba(0, 0, 0, 0.07);}.ace-chrome .ace_gutter-active-line {background-color : #dcdcdc;}.ace-chrome .ace_marker-layer .ace_selected-word {background: rgb(250, 250, 255);border: 1px solid rgb(200, 200, 250);}.ace-chrome .ace_storage,.ace-chrome .ace_keyword,.ace-chrome .ace_meta.ace_tag {color: rgb(147, 15, 128);}.ace-chrome .ace_string.ace_regex {color: rgb(255, 0, 0)}.ace-chrome .ace_string {color: #1A1AA6;}.ace-chrome .ace_entity.ace_other.ace_attribute-name {color: #994409;}.ace-chrome .ace_indent-guide {background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAE0lEQVQImWP4////f4bLly//BwAmVgd1/w11/gAAAABJRU5ErkJggg==") right repeat-y;}
+/*# sourceURL=ace/css/ace-chrome */</style><style>    .error_widget_wrapper {        background: inherit;        color: inherit;        border:none    }    .error_widget {        border-top: solid 2px;        border-bottom: solid 2px;        margin: 5px 0;        padding: 10px 40px;        white-space: pre-wrap;    }    .error_widget.ace_error, .error_widget_arrow.ace_error{        border-color: #ff5a5a    }    .error_widget.ace_warning, .error_widget_arrow.ace_warning{        border-color: #F1D817    }    .error_widget.ace_info, .error_widget_arrow.ace_info{        border-color: #5a5a5a    }    .error_widget.ace_ok, .error_widget_arrow.ace_ok{        border-color: #5aaa5a    }    .error_widget_arrow {        position: absolute;        border: solid 5px;        border-top-color: transparent!important;        border-right-color: transparent!important;        border-left-color: transparent!important;        top: -5px;    }</style><style id="ace-tm">.ace-tm .ace_gutter {background: #f0f0f0;color: #333;}.ace-tm .ace_print-margin {width: 1px;background: #e8e8e8;}.ace-tm .ace_fold {background-color: #6B72E6;}.ace-tm {background-color: #FFFFFF;color: black;}.ace-tm .ace_cursor {color: black;}.ace-tm .ace_invisible {color: rgb(191, 191, 191);}.ace-tm .ace_storage,.ace-tm .ace_keyword {color: blue;}.ace-tm .ace_constant {color: rgb(197, 6, 11);}.ace-tm .ace_constant.ace_buildin {color: rgb(88, 72, 246);}.ace-tm .ace_constant.ace_language {color: rgb(88, 92, 246);}.ace-tm .ace_constant.ace_library {color: rgb(6, 150, 14);}.ace-tm .ace_invalid {background-color: rgba(255, 0, 0, 0.1);color: red;}.ace-tm .ace_support.ace_function {color: rgb(60, 76, 114);}.ace-tm .ace_support.ace_constant {color: rgb(6, 150, 14);}.ace-tm .ace_support.ace_type,.ace-tm .ace_support.ace_class {color: rgb(109, 121, 222);}.ace-tm .ace_keyword.ace_operator {color: rgb(104, 118, 135);}.ace-tm .ace_string {color: rgb(3, 106, 7);}.ace-tm .ace_comment {color: rgb(76, 136, 107);}.ace-tm .ace_comment.ace_doc {color: rgb(0, 102, 255);}.ace-tm .ace_comment.ace_doc.ace_tag {color: rgb(128, 159, 191);}.ace-tm .ace_constant.ace_numeric {color: rgb(0, 0, 205);}.ace-tm .ace_variable {color: rgb(49, 132, 149);}.ace-tm .ace_xml-pe {color: rgb(104, 104, 91);}.ace-tm .ace_entity.ace_name.ace_function {color: #0000A2;}.ace-tm .ace_heading {color: rgb(12, 7, 255);}.ace-tm .ace_list {color:rgb(185, 6, 144);}.ace-tm .ace_meta.ace_tag {color:rgb(0, 22, 142);}.ace-tm .ace_string.ace_regex {color: rgb(255, 0, 0)}.ace-tm .ace_marker-layer .ace_selection {background: rgb(181, 213, 255);}.ace-tm.ace_multiselect .ace_selection.ace_start {box-shadow: 0 0 3px 0px white;}.ace-tm .ace_marker-layer .ace_step {background: rgb(252, 255, 0);}.ace-tm .ace_marker-layer .ace_stack {background: rgb(164, 229, 101);}.ace-tm .ace_marker-layer .ace_bracket {margin: -1px 0 0 -1px;border: 1px solid rgb(192, 192, 192);}.ace-tm .ace_marker-layer .ace_active-line {background: rgba(0, 0, 0, 0.07);}.ace-tm .ace_gutter-active-line {background-color : #dcdcdc;}.ace-tm .ace_marker-layer .ace_selected-word {background: rgb(250, 250, 255);border: 1px solid rgb(200, 200, 250);}.ace-tm .ace_indent-guide {background: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAACCAYAAACZgbYnAAAAE0lEQVQImWP4////f4bLly//BwAmVgd1/w11/gAAAABJRU5ErkJggg==") right repeat-y;}
+/*# sourceURL=ace/css/ace-tm */</style><style id="ace_editor.css">.ace_br1 {border-top-left-radius    : 3px;}.ace_br2 {border-top-right-radius   : 3px;}.ace_br3 {border-top-left-radius    : 3px; border-top-right-radius:    3px;}.ace_br4 {border-bottom-right-radius: 3px;}.ace_br5 {border-top-left-radius    : 3px; border-bottom-right-radius: 3px;}.ace_br6 {border-top-right-radius   : 3px; border-bottom-right-radius: 3px;}.ace_br7 {border-top-left-radius    : 3px; border-top-right-radius:    3px; border-bottom-right-radius: 3px;}.ace_br8 {border-bottom-left-radius : 3px;}.ace_br9 {border-top-left-radius    : 3px; border-bottom-left-radius:  3px;}.ace_br10{border-top-right-radius   : 3px; border-bottom-left-radius:  3px;}.ace_br11{border-top-left-radius    : 3px; border-top-right-radius:    3px; border-bottom-left-radius:  3px;}.ace_br12{border-bottom-right-radius: 3px; border-bottom-left-radius:  3px;}.ace_br13{border-top-left-radius    : 3px; border-bottom-right-radius: 3px; border-bottom-left-radius:  3px;}.ace_br14{border-top-right-radius   : 3px; border-bottom-right-radius: 3px; border-bottom-left-radius:  3px;}.ace_br15{border-top-left-radius    : 3px; border-top-right-radius:    3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px;}.ace_editor {position: relative;overflow: hidden;padding: 0;font: 12px/normal 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', 'source-code-pro', monospace;direction: ltr;text-align: left;-webkit-tap-highlight-color: rgba(0, 0, 0, 0);}.ace_scroller {position: absolute;overflow: hidden;top: 0;bottom: 0;background-color: inherit;-ms-user-select: none;-moz-user-select: none;-webkit-user-select: none;user-select: none;cursor: text;}.ace_content {position: absolute;box-sizing: border-box;min-width: 100%;contain: style size layout;font-variant-ligatures: no-common-ligatures;}.ace_dragging .ace_scroller:before{position: absolute;top: 0;left: 0;right: 0;bottom: 0;content: '';background: rgba(250, 250, 250, 0.01);z-index: 1000;}.ace_dragging.ace_dark .ace_scroller:before{background: rgba(0, 0, 0, 0.01);}.ace_selecting, .ace_selecting * {cursor: text !important;}.ace_gutter {position: absolute;overflow : hidden;width: auto;top: 0;bottom: 0;left: 0;cursor: default;z-index: 4;-ms-user-select: none;-moz-user-select: none;-webkit-user-select: none;user-select: none;contain: style size layout;}.ace_gutter-active-line {position: absolute;left: 0;right: 0;}.ace_scroller.ace_scroll-left {box-shadow: 17px 0 16px -16px rgba(0, 0, 0, 0.4) inset;}.ace_gutter-cell {position: absolute;top: 0;left: 0;right: 0;padding-left: 19px;padding-right: 6px;background-repeat: no-repeat;}.ace_gutter-cell.ace_error {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAABOFBMVEX/////////QRswFAb/Ui4wFAYwFAYwFAaWGAfDRymzOSH/PxswFAb/SiUwFAYwFAbUPRvjQiDllog5HhHdRybsTi3/Tyv9Tir+Syj/UC3////XurebMBIwFAb/RSHbPx/gUzfdwL3kzMivKBAwFAbbvbnhPx66NhowFAYwFAaZJg8wFAaxKBDZurf/RB6mMxb/SCMwFAYwFAbxQB3+RB4wFAb/Qhy4Oh+4QifbNRcwFAYwFAYwFAb/QRzdNhgwFAYwFAbav7v/Uy7oaE68MBK5LxLewr/r2NXewLswFAaxJw4wFAbkPRy2PyYwFAaxKhLm1tMwFAazPiQwFAaUGAb/QBrfOx3bvrv/VC/maE4wFAbRPBq6MRO8Qynew8Dp2tjfwb0wFAbx6eju5+by6uns4uH9/f36+vr/GkHjAAAAYnRSTlMAGt+64rnWu/bo8eAA4InH3+DwoN7j4eLi4xP99Nfg4+b+/u9B/eDs1MD1mO7+4PHg2MXa347g7vDizMLN4eG+Pv7i5evs/v79yu7S3/DV7/498Yv24eH+4ufQ3Ozu/v7+y13sRqwAAADLSURBVHjaZc/XDsFgGIBhtDrshlitmk2IrbHFqL2pvXf/+78DPokj7+Fz9qpU/9UXJIlhmPaTaQ6QPaz0mm+5gwkgovcV6GZzd5JtCQwgsxoHOvJO15kleRLAnMgHFIESUEPmawB9ngmelTtipwwfASilxOLyiV5UVUyVAfbG0cCPHig+GBkzAENHS0AstVF6bacZIOzgLmxsHbt2OecNgJC83JERmePUYq8ARGkJx6XtFsdddBQgZE2nPR6CICZhawjA4Fb/chv+399kfR+MMMDGOQAAAABJRU5ErkJggg==");background-repeat: no-repeat;background-position: 2px center;}.ace_gutter-cell.ace_warning {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAmVBMVEX///8AAAD///8AAAAAAABPSzb/5sAAAAB/blH/73z/ulkAAAAAAAD85pkAAAAAAAACAgP/vGz/rkDerGbGrV7/pkQICAf////e0IsAAAD/oED/qTvhrnUAAAD/yHD/njcAAADuv2r/nz//oTj/p064oGf/zHAAAAA9Nir/tFIAAAD/tlTiuWf/tkIAAACynXEAAAAAAAAtIRW7zBpBAAAAM3RSTlMAABR1m7RXO8Ln31Z36zT+neXe5OzooRDfn+TZ4p3h2hTf4t3k3ucyrN1K5+Xaks52Sfs9CXgrAAAAjklEQVR42o3PbQ+CIBQFYEwboPhSYgoYunIqqLn6/z8uYdH8Vmdnu9vz4WwXgN/xTPRD2+sgOcZjsge/whXZgUaYYvT8QnuJaUrjrHUQreGczuEafQCO/SJTufTbroWsPgsllVhq3wJEk2jUSzX3CUEDJC84707djRc5MTAQxoLgupWRwW6UB5fS++NV8AbOZgnsC7BpEAAAAABJRU5ErkJggg==");background-position: 2px center;}.ace_gutter-cell.ace_info {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAAJ0Uk5TAAB2k804AAAAPklEQVQY02NgIB68QuO3tiLznjAwpKTgNyDbMegwisCHZUETUZV0ZqOquBpXj2rtnpSJT1AEnnRmL2OgGgAAIKkRQap2htgAAAAASUVORK5CYII=");background-position: 2px center;}.ace_dark .ace_gutter-cell.ace_info {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAAChoaGAgIAqKiq+vr6tra1ZWVmUlJSbm5s8PDxubm56enrdgzg3AAAAAXRSTlMAQObYZgAAAClJREFUeNpjYMAPdsMYHegyJZFQBlsUlMFVCWUYKkAZMxZAGdxlDMQBAG+TBP4B6RyJAAAAAElFTkSuQmCC");}.ace_scrollbar {contain: strict;position: absolute;right: 0;bottom: 0;z-index: 6;}.ace_scrollbar-inner {position: absolute;cursor: text;left: 0;top: 0;}.ace_scrollbar-v{overflow-x: hidden;overflow-y: scroll;top: 0;}.ace_scrollbar-h {overflow-x: scroll;overflow-y: hidden;left: 0;}.ace_print-margin {position: absolute;height: 100%;}.ace_text-input {position: absolute;z-index: 0;width: 0.5em;height: 1em;opacity: 0;background: transparent;-moz-appearance: none;appearance: none;border: none;resize: none;outline: none;overflow: hidden;font: inherit;padding: 0 1px;margin: 0 -1px;contain: strict;-ms-user-select: text;-moz-user-select: text;-webkit-user-select: text;user-select: text;white-space: pre!important;}.ace_text-input.ace_composition {background: transparent;color: inherit;z-index: 1000;opacity: 1;}.ace_composition_placeholder { color: transparent }.ace_composition_marker { border-bottom: 1px solid;position: absolute;border-radius: 0;margin-top: 1px;}[ace_nocontext=true] {transform: none!important;filter: none!important;clip-path: none!important;mask : none!important;contain: none!important;perspective: none!important;mix-blend-mode: initial!important;z-index: auto;}.ace_layer {z-index: 1;position: absolute;overflow: hidden;word-wrap: normal;white-space: pre;height: 100%;width: 100%;box-sizing: border-box;pointer-events: none;}.ace_gutter-layer {position: relative;width: auto;text-align: right;pointer-events: auto;height: 1000000px;contain: style size layout;}.ace_text-layer {font: inherit !important;position: absolute;height: 1000000px;width: 1000000px;contain: style size layout;}.ace_text-layer > .ace_line, .ace_text-layer > .ace_line_group {contain: style size layout;position: absolute;top: 0;left: 0;right: 0;}.ace_hidpi .ace_text-layer,.ace_hidpi .ace_gutter-layer,.ace_hidpi .ace_content,.ace_hidpi .ace_gutter {contain: strict;will-change: transform;}.ace_hidpi .ace_text-layer > .ace_line, .ace_hidpi .ace_text-layer > .ace_line_group {contain: strict;}.ace_cjk {display: inline-block;text-align: center;}.ace_cursor-layer {z-index: 4;}.ace_cursor {z-index: 4;position: absolute;box-sizing: border-box;border-left: 2px solid;transform: translatez(0);}.ace_multiselect .ace_cursor {border-left-width: 1px;}.ace_slim-cursors .ace_cursor {border-left-width: 1px;}.ace_overwrite-cursors .ace_cursor {border-left-width: 0;border-bottom: 1px solid;}.ace_hidden-cursors .ace_cursor {opacity: 0.2;}.ace_hasPlaceholder .ace_hidden-cursors .ace_cursor {opacity: 0;}.ace_smooth-blinking .ace_cursor {transition: opacity 0.18s;}.ace_animate-blinking .ace_cursor {animation-duration: 1000ms;animation-timing-function: step-end;animation-name: blink-ace-animate;animation-iteration-count: infinite;}.ace_animate-blinking.ace_smooth-blinking .ace_cursor {animation-duration: 1000ms;animation-timing-function: ease-in-out;animation-name: blink-ace-animate-smooth;}@keyframes blink-ace-animate {from, to { opacity: 1; }60% { opacity: 0; }}@keyframes blink-ace-animate-smooth {from, to { opacity: 1; }45% { opacity: 1; }60% { opacity: 0; }85% { opacity: 0; }}.ace_marker-layer .ace_step, .ace_marker-layer .ace_stack {position: absolute;z-index: 3;}.ace_marker-layer .ace_selection {position: absolute;z-index: 5;}.ace_marker-layer .ace_bracket {position: absolute;z-index: 6;}.ace_marker-layer .ace_error_bracket {position: absolute;border-bottom: 1px solid #DE5555;border-radius: 0;}.ace_marker-layer .ace_active-line {position: absolute;z-index: 2;}.ace_marker-layer .ace_selected-word {position: absolute;z-index: 4;box-sizing: border-box;}.ace_line .ace_fold {box-sizing: border-box;display: inline-block;height: 11px;margin-top: -2px;vertical-align: middle;background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAAJCAYAAADU6McMAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAJpJREFUeNpi/P//PwOlgAXGYGRklAVSokD8GmjwY1wasKljQpYACtpCFeADcHVQfQyMQAwzwAZI3wJKvCLkfKBaMSClBlR7BOQikCFGQEErIH0VqkabiGCAqwUadAzZJRxQr/0gwiXIal8zQQPnNVTgJ1TdawL0T5gBIP1MUJNhBv2HKoQHHjqNrA4WO4zY0glyNKLT2KIfIMAAQsdgGiXvgnYAAAAASUVORK5CYII="),url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAA3CAYAAADNNiA5AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACJJREFUeNpi+P//fxgTAwPDBxDxD078RSX+YeEyDFMCIMAAI3INmXiwf2YAAAAASUVORK5CYII=");background-repeat: no-repeat, repeat-x;background-position: center center, top left;color: transparent;border: 1px solid black;border-radius: 2px;cursor: pointer;pointer-events: auto;}.ace_dark .ace_fold {}.ace_fold:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAAJCAYAAADU6McMAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAJpJREFUeNpi/P//PwOlgAXGYGRklAVSokD8GmjwY1wasKljQpYACtpCFeADcHVQfQyMQAwzwAZI3wJKvCLkfKBaMSClBlR7BOQikCFGQEErIH0VqkabiGCAqwUadAzZJRxQr/0gwiXIal8zQQPnNVTgJ1TdawL0T5gBIP1MUJNhBv2HKoQHHjqNrA4WO4zY0glyNKLT2KIfIMAAQsdgGiXvgnYAAAAASUVORK5CYII="),url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAA3CAYAAADNNiA5AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpi+P//fz4TAwPDZxDxD5X4i5fLMEwJgAADAEPVDbjNw87ZAAAAAElFTkSuQmCC");}.ace_tooltip {background-color: #FFF;background-image: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.1));border: 1px solid gray;border-radius: 1px;box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);color: black;max-width: 100%;padding: 3px 4px;position: fixed;z-index: 999999;box-sizing: border-box;cursor: default;white-space: pre;word-wrap: break-word;line-height: normal;font-style: normal;font-weight: normal;letter-spacing: normal;pointer-events: none;}.ace_folding-enabled > .ace_gutter-cell {padding-right: 13px;}.ace_fold-widget {box-sizing: border-box;margin: 0 -12px 0 1px;display: none;width: 11px;vertical-align: top;background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAANElEQVR42mWKsQ0AMAzC8ixLlrzQjzmBiEjp0A6WwBCSPgKAXoLkqSot7nN3yMwR7pZ32NzpKkVoDBUxKAAAAABJRU5ErkJggg==");background-repeat: no-repeat;background-position: center;border-radius: 3px;border: 1px solid transparent;cursor: pointer;}.ace_folding-enabled .ace_fold-widget {display: inline-block;   }.ace_fold-widget.ace_end {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAANElEQVR42m3HwQkAMAhD0YzsRchFKI7sAikeWkrxwScEB0nh5e7KTPWimZki4tYfVbX+MNl4pyZXejUO1QAAAABJRU5ErkJggg==");}.ace_fold-widget.ace_closed {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAGCAYAAAAG5SQMAAAAOUlEQVR42jXKwQkAMAgDwKwqKD4EwQ26sSOkVWjgIIHAzPiCgaqiqnJHZnKICBERHN194O5b9vbLuAVRL+l0YWnZAAAAAElFTkSuQmCCXA==");}.ace_fold-widget:hover {border: 1px solid rgba(0, 0, 0, 0.3);background-color: rgba(255, 255, 255, 0.2);box-shadow: 0 1px 1px rgba(255, 255, 255, 0.7);}.ace_fold-widget:active {border: 1px solid rgba(0, 0, 0, 0.4);background-color: rgba(0, 0, 0, 0.05);box-shadow: 0 1px 1px rgba(255, 255, 255, 0.8);}.ace_dark .ace_fold-widget {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHklEQVQIW2P4//8/AzoGEQ7oGCaLLAhWiSwB146BAQCSTPYocqT0AAAAAElFTkSuQmCC");}.ace_dark .ace_fold-widget.ace_end {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAH0lEQVQIW2P4//8/AxQ7wNjIAjDMgC4AxjCVKBirIAAF0kz2rlhxpAAAAABJRU5ErkJggg==");}.ace_dark .ace_fold-widget.ace_closed {background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAAFCAYAAACAcVaiAAAAHElEQVQIW2P4//+/AxAzgDADlOOAznHAKgPWAwARji8UIDTfQQAAAABJRU5ErkJggg==");}.ace_dark .ace_fold-widget:hover {box-shadow: 0 1px 1px rgba(255, 255, 255, 0.2);background-color: rgba(255, 255, 255, 0.1);}.ace_dark .ace_fold-widget:active {box-shadow: 0 1px 1px rgba(255, 255, 255, 0.2);}.ace_inline_button {border: 1px solid lightgray;display: inline-block;margin: -1px 8px;padding: 0 5px;pointer-events: auto;cursor: pointer;}.ace_inline_button:hover {border-color: gray;background: rgba(200,200,200,0.2);display: inline-block;pointer-events: auto;}.ace_fold-widget.ace_invalid {background-color: #FFB4B4;border-color: #DE5555;}.ace_fade-fold-widgets .ace_fold-widget {transition: opacity 0.4s ease 0.05s;opacity: 0;}.ace_fade-fold-widgets:hover .ace_fold-widget {transition: opacity 0.05s ease 0.05s;opacity:1;}.ace_underline {text-decoration: underline;}.ace_bold {font-weight: bold;}.ace_nobold .ace_bold {font-weight: normal;}.ace_italic {font-style: italic;}.ace_error-marker {background-color: rgba(255, 0, 0,0.2);position: absolute;z-index: 9;}.ace_highlight-marker {background-color: rgba(255, 255, 0,0.2);position: absolute;z-index: 8;}.ace_mobile-menu {position: absolute;line-height: 1.5;border-radius: 4px;-ms-user-select: none;-moz-user-select: none;-webkit-user-select: none;user-select: none;background: white;box-shadow: 1px 3px 2px grey;border: 1px solid #dcdcdc;color: black;}.ace_dark > .ace_mobile-menu {background: #333;color: #ccc;box-shadow: 1px 3px 2px grey;border: 1px solid #444;}.ace_mobile-button {padding: 2px;cursor: pointer;overflow: hidden;}.ace_mobile-button:hover {background-color: #eee;opacity:1;}.ace_mobile-button:active {background-color: #ddd;}.ace_placeholder {font-family: arial;transform: scale(0.9);transform-origin: left;white-space: pre;opacity: 0.7;margin: 0 10px;}
+/*# sourceURL=ace/css/ace_editor.css */</style>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Text Editor is a free app for creating and opening text files and photos on PC, Mac, Android, iPhone, and Google Drive.">
+    <meta name="keywords" content="Text, photo, editor, text editor, photo editor, image editor, create, textfile, photo, image, code, code editor, text edit, view, open, free, app, mac, PC, android, iphone, google, drive, cloud">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>index.html - Text Editor</title>
+
+    <link rel="icon" href="https://texteditor.co/favicon.png" type="image/x-icon">
+
+    <link rel="stylesheet" type="text/css" href="./index.html - Text Editor_files/styles-main-2-11-min.css">
+
+    <link href="./index.html - Text Editor_files/css" rel="stylesheet">
+    <link href="./index.html - Text Editor_files/css(1)" rel="stylesheet">
+
+    <script src="./index.html - Text Editor_files/f.txt"></script><script src="./index.html - Text Editor_files/cb=gapi.loaded_0" async=""></script><script src="./index.html - Text Editor_files/f(1).txt"></script><script async="" src="./index.html - Text Editor_files/bootloader-2-11-min.js"></script>
+    
+    <script data-ad-client="ca-pub-6406277318721692" async="" src="./index.html - Text Editor_files/f(2).txt" data-checked-head="true"></script>
+  <meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script type="text/javascript" src="./index.html - Text Editor_files/api.js" gapi_processed="true"></script><script type="text/javascript" src="./index.html - Text Editor_files/core-2-11-min.js"></script><script type="text/javascript" src="./index.html - Text Editor_files/js"></script><script type="text/javascript" src="./index.html - Text Editor_files/ace.js"></script><script type="text/javascript" src="./index.html - Text Editor_files/jschardet3-0-0.min.js"></script><script type="text/javascript" src="./index.html - Text Editor_files/f(2).txt"></script><script src="./index.html - Text Editor_files/theme-chrome.js"></script><script async="" src="./index.html - Text Editor_files/ca-pub-6406277318721692"></script><script async="" src="./index.html - Text Editor_files/AGSKWxUXkBJIkHapzqq-VrMObB68Pd2jBcAPrdbMLfd7GM6Clh8Bp8GzaJvqAxEa3mSEcRAEXZflRF0Dt9Qt2OsTgTb6M3Q-XUi9j6x23hrXdsFJaaJ9kLxN2CFmQI86UOWb9zpMBrLj9g=="></script><script async="" src="./index.html - Text Editor_files/AGSKWxUvOWtEsmZjZ5g-KMuh2QCVumpq-QAiDwakH8wl6OY6Ia9ahYZR0typZAiaVqP7BGtsi5PKCKw7xWqnUVE9PAvcRgp_Z9xpi-XkWgus4FLn2Mh4UVuM5b-CAWINbzTwqLKBtF03zA=="></script><script async="" src="./index.html - Text Editor_files/AGSKWxW88RsXEvCOtCeP7ANLg5kaRV1G91qmz30DxiX4H4RTzwsWcp8sjTv9xCkN1926iSwos2mJd3go3oxnBTwFkwhi63sxn7GSOKNAv9mFVSGjOuxOd9w-wHbY2f-2j7r75XJ0KCEL3Q=="></script><script src="./index.html - Text Editor_files/ext-prompt.js"></script><script src="./index.html - Text Editor_files/ext-settings_menu.js"></script><script src="./index.html - Text Editor_files/mode-html.js"></script></head>
+
+  <body>
+
+    <!-- HEADER -->
+    <div id="header">
+      <div id="headerLeft">
+        <div id="headerIcon">
+          <img id="headerIconImg" src="./index.html - Text Editor_files/texteditor.png" alt="Text Editor">
+        </div>
+
+        <div id="headerData">
+          <div id="appTextHeader" hidden="">Text Editor</div>
+
+          <div id="textFilenameInputContainer">
+            <input id="textFilenameInput" placeholder="Filename" style="cursor: pointer;">
+          </div>
+
+          <h1 id="appCaption" hidden="">
+            Free app for editing text files
+          </h1>
+        </div> <!-- ENDS HEAER DATA -->
+      </div> <!-- ENDS HEADER LEFT-->
+
+      <div id="headerActionContainer">
+
+        <div id="actionStatusLabel">File renamed</div>
+
+        <div id="mainIconContainer">
+          <i id="mainIcon" class="material-icons" aria-hidden="true">cloud_done</i>
+          <div id="mainSpinner" class="newSpinnerDiv" hidden="">
+            <img src="./index.html - Text Editor_files/spinner-44.gif" class="newSpinnerImg" alt="Loading...">
+          </div>
+        </div>
+
+        <div id="actionButtonContainer">
+          <button id="saveToDriveButton" class="ze-button ze-button--raised--colored headerActionButton saveToDriveButton" disabled="">
+            <img src="./index.html - Text Editor_files/drive-add.svg" class="material-icons ze-button-icon previewSaveToDriveButtonIcon" aria-hidden="true">
+            <span class="hideOnMobileOrDisplayInline">Save to Drive</span>
+          </button>
+
+          <button id="saveCopyButton" disabled="" class="ze-button ze-button--raised--colored ze-button-left headerActionButton downloadButton" hidden="">
+            <img src="./index.html - Text Editor_files/drive-add.svg" class="material-icons ze-button-icon previewSaveToDriveButtonIcon" aria-hidden="true">
+            <span class="hideOnMobileOrDisplayInline">Save a Copy</span>
+          </button>
+
+          <button id="downloadButton" class="ze-button ze-button--raised--colored ze-button-left headerActionButton downloadButton">
+            <i class="material-icons ze-button-icon" aria-hidden="true">save_alt</i>
+            <span class="hideOnMobileOrDisplayInline">Download</span>
+          </button>
+
+          <button id="retryButton" class="ze-button ze-button--raised ze-button-left headerActionButton retryButton" hidden="">
+            <i class="material-icons ze-button-icon" aria-hidden="true">refresh</i>
+            Retry
+          </button>
+
+          <button id="cancelButton" class="ze-button ze-button--colored ze-button-left headerActionButton cancelButton" hidden="">
+            <i class="material-icons ze-button-icon" aria-hidden="true">cancel</i>
+            Cancel
+          </button>
+
+          <button id="viewFilesButton" class="ze-button ze-button--raised--colored ze-button-left headerActionButton primaryButton" hidden="">
+            <img src="./index.html - Text Editor_files/drive-main.svg" class="material-icons ze-button-icon previewSaveToDriveButtonIcon" aria-hidden="true">
+            View in Drive
+          </button>
+
+          <button id="closeButton" class="ze-button ze-icon-button closeButton" aria-label="Close">
+            <i class="material-icons ze-icon-button-icon ze-icon-button-icon-large">clear</i>
+          </button>
+        </div> <!-- ENDS ACTION BUTTON CONTAINER -->
+
+      </div> <!-- ENDS HEADER ACTION CONTAINER -->
+
+      <div id="profileImageDiv">
+        <div id="profileName" title="Katherine Kyle (katherinekyle15@gmail.com)">Katherine</div>
+        <img id="profileImageImg" src="./index.html - Text Editor_files/unnamed.png" alt="Google Account" title="Switch Google Account">
+      </div>
+
+      <div id="progressBarContainer" class="progressBarContainer">
+        <div id="mainProgressBar" class="linear-progress mainProgressBar">
+          <div class="linear-progressbar linear-progress-bar bar1" style="width: 100%;"></div>
+        </div>
+      </div>
+
+    </div> <!-- ENDS HEADER -->
+
+    <div id="centeredBodyContent">
+      <div id="mainWrapper">
+        <div id="appContent">
+          <div id="mainApp">
+            <div id="adHeading">
+              ▾ ADVERTISEMENT ▾
+            </div>
+
+            <div id="topBanner" class="topBanner">
+              <ins class="adsbygoogle topBannerIns" data-ad-client="ca-pub-6406277318721692" data-ad-slot="9871227142"></ins>
+            </div>
+
+            <div id="mainBackgroundSpinner" hidden="">
+              <div id="backgroundSpinnerDiv">
+                <img id="backgroundSpinnerImg" src="./index.html - Text Editor_files/spinner-44.gif" alt="Loading...">
+              </div>
+              <div id="backgroundSpinnerText">
+                Loading...
+              </div>
+              <div id="backgroundSpinnerTextFilename">
+                Loading...
+              </div>
+            </div>
+
+            <!-- MAIN TEXT AREA AND CONTAINER -->
+            <div id="mainEditorContainer" class="cardShadow">
+
+              <!-- EDITOR TOOLBAR -->
+              <div id="appToolbar">
+                <div id="appToolbarPrimary">
+                  <div id="undoButton" class="editorToolbarButton" aria-label="Undo" title="Undo">
+                    <i class="material-icons editorToolbarButtonImg">undo</i>
+                  </div>
+
+                  <div id="redoButton" class="editorToolbarButton" aria-label="Redo" title="Redo">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">redo</i>
+                  </div>
+
+                  <div id="printButton" class="editorToolbarButton editorToolbarButtonLeftSpace" aria-label="Print" title="Print">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">print</i>
+                  </div>
+
+                  <div id="toggleNumbersButton" class="editorToolbarButton editorToolbarButtonLeftSpace" aria-label="Line numbers" title="Line numbers">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">format_list_numbered</i>
+                  </div>
+
+                  <div id="wordWrapButton" class="editorToolbarButton" aria-label="word wrap" title="Word wrap">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">wrap_text</i>
+                  </div>
+
+                  <div id="indentSoftWrapButton" class="editorToolbarButton" aria-label="Line wrap indents" title="Line wrap indents">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">format_indent_increase</i>
+                  </div>
+
+                  <div id="printMarginButton" class="editorToolbarButton" aria-label="Print margin" title="Print margin">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">border_right</i>
+                  </div>
+
+                  <div id="tabsButton" class="editorToolbarButton" aria-label="Tab / Spaces" title="Tabs / Spaces">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">keyboard_tab</i>
+                  </div>
+
+                  <div id="showInvisiblesButton" class="editorToolbarButton" aria-label="Whitespace characters" title="Whitespace characters">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">more_horiz</i>
+                  </div>
+
+                  <div id="increaseFontSizeButton" class="editorToolbarButton editorToolbarButtonLeftSpace" aria-label="Font size" title="Font size">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">text_fields</i>
+                  </div>
+
+                  <div id="themeButton" class="editorToolbarButton" aria-label="Editor theme" title="Editor theme">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">color_lens</i>
+                  </div>
+
+                  <!--
+                  <button id="lineBreakButton" class="editorToolbarButton" aria-label="Toggle line breaks" title="Toogle line breaks">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">format_textdirection_l_to_r</i>
+                  </button>
+                  -->
+
+                  <div id="findReplaceButton" class="editorToolbarButton editorToolbarButtonLeftSpace" aria-label="Find and replace" title="Find and replace">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">find_replace</i>
+                  </div>
+
+                  <div id="gotoLineButton" class="editorToolbarButton" aria-label="Go to line" title="Go to line">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">double_arrow</i>
+                  </div>
+
+
+                  <div id="keyboardShortcutsButton" class="editorToolbarButton editorToolbarButtonLeftSpace" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">keyboard</i>
+                  </div>
+
+                  <div id="settingsMenuButton" class="editorToolbarButton" aria-label="Settings menu" title="Settings menu">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">settings</i>
+                  </div>
+
+                  <div id="commandPalletteButton" class="editorToolbarButton" aria-label="Command menu" title="Command menu">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip">stars</i>
+                  </div>
+
+                  <div id="openInDriveButton" class="editorToolbarButton" hidden="" aria-label="Open in Drive" title="Open in Drive">
+                    <i class="material-icons editorToolbarButtonImg md-tooltip" aria-hidden="true">open_in_new</i>
+                    <!-- Open in Drive -->
+                  </div>
+                </div>
+
+                <div id="appToolbarSecondary">
+                </div>
+
+              </div> <!-- ENDS APP TOOLBAR -->
+              <div id="mainEditor" tabindex="0" class=" ace_editor ace_hidpi ace-chrome" style="font-size: 16px;"><textarea class="ace_text-input" wrap="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="opacity: 0; font-size: 1px; height: 1px; width: 1px; transform: translate(66px, 271px);"></textarea><div class="ace_gutter" aria-hidden="true" style="display: block; left: 0px; width: 62px;"><div class="ace_layer ace_gutter-layer ace_folding-enabled" style="height: 1e+06px; transform: translate(0px, -4679px); width: 62px;"><div class="ace_gutter-cell " style="height: 22px; top: 4664px;">213<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4686px;">214<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4708px;">215<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4730px;">216<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4752px;">217<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4774px;">218<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4796px;">219<span class="ace_fold-widget ace_start ace_open" style="display: inline-block; height: 22px;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4818px;">220<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4840px;">221<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4862px;">222<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4884px;">223<span style="display: none;"></span></div><div class="ace_gutter-cell " style="height: 22px; top: 4906px;">224<span style="display: none;"></span></div><div class="ace_gutter-cell ace_gutter-active-line " style="height: 22px; top: 4928px;">225<span style="display: none;"></span></div></div></div><div class="ace_scroller" style="line-height: 22px; left: 61.8047px; right: 0px; bottom: 0px;"><div class="ace_content" style="transform: translate(0px, -15px); width: 1313.2px; height: 564px;"><div class="ace_layer ace_print-margin-layer"><div class="ace_print-margin" style="left: 772px; visibility: hidden;"></div></div><div class="ace_layer ace_marker-layer"><div class="ace_active-line" style="height: 22px; top: 264px; left: 0px; right: 0px;"></div></div><div class="ace_layer ace_text-layer" style="height: 1e+06px; margin: 0px 4px; transform: translate(0px, -4664px);"><div class="ace_line_group" style="height: 22px; top: 4664px;"><div class="ace_line" style="height: 22px;"><span class="ace_indent-guide">    </span><span class="ace_indent-guide">    </span><span class="ace_text ace_xml">  </span><span class="ace_meta ace_tag ace_punctuation ace_tag-open ace_xml">&lt;</span><span class="ace_meta ace_tag ace_tag-name ace_xml">p</span><span class="ace_text ace_tag-whitespace ace_xml"> </span><span class="ace_entity ace_other ace_attribute-name ace_xml">class</span><span class="ace_keyword ace_operator ace_attribute-equals ace_xml">=</span><span class="ace_string ace_attribute-value ace_xml">"code"</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span><span class="ace_text ace_xml">FAS101</span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">p</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4686px;"><div class="ace_line" style="height: 22px;"><span class="ace_indent-guide">    </span><span class="ace_indent-guide">    </span><span class="ace_text ace_xml">  </span><span class="ace_meta ace_tag ace_punctuation ace_tag-open ace_xml">&lt;</span><span class="ace_meta ace_tag ace_tag-name ace_xml">p</span><span class="ace_text ace_tag-whitespace ace_xml"> </span><span class="ace_entity ace_other ace_attribute-name ace_xml">class</span><span class="ace_keyword ace_operator ace_attribute-equals ace_xml">=</span><span class="ace_string ace_attribute-value ace_xml">"sub"</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span><span class="ace_text ace_xml">FAS101</span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">p</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4708px;"><div class="ace_line" style="height: 22px;"><span class="ace_indent-guide">    </span><span class="ace_text ace_xml">    </span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">div</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4730px;"><div class="ace_line" style="height: 22px;"><span class="ace_indent-guide">    </span><span class="ace_text ace_xml">  </span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">article</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4752px;"><div class="ace_line" style="height: 22px;"><span class="ace_text ace_xml">    </span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">section</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4774px;"><div class="ace_line" style="height: 22px;"></div></div><div class="ace_line_group" style="height: 22px; top: 4796px;"><div class="ace_line" style="height: 22px;"><span class="ace_text ace_xml">    </span><span class="ace_meta ace_tag ace_punctuation ace_tag-open ace_xml">&lt;</span><span class="ace_meta ace_tag ace_tag-name ace_xml">footer</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4818px;"><div class="ace_line" style="height: 22px;"><span class="ace_indent-guide">    </span><span class="ace_text ace_xml">  Simple mock dashboard based on your PDF screenshot.</span></div></div><div class="ace_line_group" style="height: 22px; top: 4840px;"><div class="ace_line" style="height: 22px;"><span class="ace_text ace_xml">    </span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">footer</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4862px;"><div class="ace_line" style="height: 22px;"><span class="ace_text ace_xml">  </span><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">main</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4884px;"><div class="ace_line" style="height: 22px;"><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">body</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4906px;"><div class="ace_line" style="height: 22px;"><span class="ace_meta ace_tag ace_punctuation ace_end-tag-open ace_xml">&lt;/</span><span class="ace_meta ace_tag ace_tag-name ace_xml">html</span><span class="ace_meta ace_tag ace_punctuation ace_tag-close ace_xml">&gt;</span></div></div><div class="ace_line_group" style="height: 22px; top: 4928px;"><div class="ace_line" style="height: 22px;"></div></div></div><div class="ace_layer ace_marker-layer"></div><div class="ace_layer ace_cursor-layer ace_hidden-cursors"><div class="ace_cursor" style="display: block; transform: translate(4px, 264px); width: 10px; height: 22px; animation-duration: 1000ms;"></div></div></div></div><div class="ace_scrollbar ace_scrollbar-v" style="width: 20px; bottom: 0px;"><div class="ace_scrollbar-inner" style="width: 20px; height: 5199px;">&nbsp;</div></div><div class="ace_scrollbar ace_scrollbar-h" style="display: none; height: 20px; left: 61.8047px; right: 0px;"><div class="ace_scrollbar-inner" style="height: 20px; width: 1375px;">&nbsp;</div></div><div style="height: auto; width: auto; top: 0px; left: 0px; visibility: hidden; position: absolute; white-space: pre; font: inherit; overflow: hidden;"><div style="height: auto; width: auto; top: 0px; left: 0px; visibility: hidden; position: absolute; white-space: pre; font: inherit; overflow: visible;">הההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההה</div><div style="height: auto; width: auto; top: 0px; left: 0px; visibility: hidden; position: absolute; white-space: pre; font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; overflow: visible;">XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</div></div></div>
+            </div> <!-- ENDS MAIN EDITOR CONTAINER -->
+
+            <!-- BEGIN Scrollable Start Page Content -->
+            <div id="mainScrollableContent" class="cardShadow" hidden="">
+
+              <!-- BEGIN Scrollable StartCard -->
+              <div id="startCard">
+                <div id="startPagePrompt">
+
+                  <h2>Welcome to Text Editor</h2>
+
+                  <div id="startPageText">
+                    <div id="startPageIcon">
+                      <img id="startPageIconImgDrive" class="startPageIconImg" src="./index.html - Text Editor_files/drive-logo.svg" alt="Google Drive" hidden="">
+                      <img id="startPageIconImgGmail" class="startPageIconImg" src="./index.html - Text Editor_files/gmail-logo.svg" alt="Gmail" hidden="">
+                      <img id="startPageIconImgGeneral" class="startPageIconImg" src="./index.html - Text Editor_files/texteditor.png" alt="Text Editor">
+                    </div>
+
+                    <div id="startPageDetailsContainer">
+                      <p>Text Editor is a free app that allows you to create, open, and edit text files on your computer and Google Drive.
+
+                      <!-- BEGIN THREE OPTIONS FOR START PAGE -->
+
+                      <!-- GENERAL USER -->
+                      </p><div id="startPageGeneralDetails" class="startPageDetails">
+                        <p id="startPageGeneralDetailsCallToAction" class="callToActionPara">To get started, open a text file with one of the buttons below.
+                      </p></div>
+
+                      <!-- GMAIL USER -->
+                      <div id="startPageGmailDetails" class="startPageDetails" hidden="">
+                        <p>You've opened a Gmail attachment with Text Editor. This will allow you to view and edit the file.
+
+                        </p><p id="startPageGmailDetailsCallToAction" class="callToActionPara" visibilityhidden="">To continue, authorize Text Editor with the button below.
+                      </p></div>
+
+                      <!-- DRIVE USER -->
+                      <div id="startPageDriveDetails" class="startPageDetails" hidden="">
+                        <p>You've opened a file in Google Drive with Text Editor. This will allow you to view and edit the file.
+
+                        </p><p id="startPageDriveDetailsCallToAction" class="callToActionPara" visibilityhidden="">To continue, authorize Text Editor with the button below.
+                      </p></div>
+
+                      <!-- NEW TEXT FILE USER -->
+                      <div id="startPageNewDetails" class="startPageDetails" hidden="">
+                        <p>You've chosen to create a new text file with Text Editor. Please wait while the application loads.
+                      </p></div>
+
+                      <!-- ALL BUTTONS CONTAINER -->
+                      <div id="startButtonsContainer">
+
+                        <!-- GENERAL BUTTON CONTAINER -->
+                        <div id="generalButtonContainer" hidden="">
+
+                          <button id="openFileFromComputerButton" class="ze-button ze-button--raised--colored openButton openButtonLeft openButtonFirstLine">
+                            <i class="material-icons ze-button-icon-large" aria-hidden="true">computer</i>
+                            Open File From Computer
+                          </button>
+
+                          <button id="openFileFromDriveButton" class="ze-button ze-button--raised--colored ze-button openButton openButtonLeft openButtonSecondLine">
+                            <img src="./index.html - Text Editor_files/drive-main.svg" class="material-icons ze-button-icon-large previewSaveToDriveButtonIcon" aria-hidden="true">
+                            Open File From Google Drive
+                          </button>
+
+                          <button id="createNewTextFileButton" class="ze-button ze-button--raised--colored openButton">
+                            <img class="material-icons ze-button-icon-large ze-button-icon-background ze-create-button-icon" src="./index.html - Text Editor_files/create_64.png" alt="Create New Text File">
+                            Create New Text File
+                          </button>
+                        </div> <!-- ENDS GENERAL BUTTON CONTAINER -->
+
+                        <!-- AUTH BUTTON CONTAINER -->
+                        <div id="authButtonContainer" hidden="">
+                          <div id="checkingAuthSpinner" hidden="">
+                            Loading...
+                            <img src="./index.html - Text Editor_files/spinner-44.gif" class="newSpinnerImg checkingAuthSpinnerImg" alt="Loading...">
+                          </div>
+
+                          <button id="authButton" class="ze-button ze-button--raised--colored" hidden="">
+                            <i class="material-icons ze-button-icon-large" aria-hidden="true">cloud_done</i>
+                            Authorize Text Editor
+                          </button>
+                          <div id="authButtonDetails">Authorization is pending your approval. Click "Allow" in the popup window to use Text Editor.</div>
+                        </div> <!-- ENDS AUTH BUTTON CONTAINER -->
+                      </div> <!-- ENDS ALL BUTTONS CONTAINER -->
+                    </div> <!-- ENDS startPageDetailsContainer-->
+                  </div> <!-- ENDS startPageText-->
+                </div> <!-- ENDS START PAGE PROMPT -->
+              </div> <!-- ENDS START CARD -->
+
+              <div id="textBlockHowToUse" class="textBlock">
+                <h2>How to use Text Editor</h2>
+                <ol>
+                  <li>First, select a text file from your computer, Google Drive, or GMail attachment.
+                  </li><li>The file will be displayed in your browser where you can then make any changes or edits.
+                  </li><li>After edits are made, press the "Save to Drive" button to save the edited file back to Google Drive.
+                  </li><li>Download a copy of the file to your computer or device using the "Download" button.</li>
+                </ol>
+              </div>
+
+              <div id="textBlock0" class="textBlock">
+                <h2>How Text Editor works</h2>
+                <ul>
+                  <li>Text Editor is a pure Javascript web app. All processing is done locally in your web browser and on your computer.
+                  </li><li>This app will open a text file of your choice, letting you make changes and save back them to Google Drive or your computer.
+                  </li><li>Text Editor can open all text files types including TXT, CSV, HTML, XML, CSS and JSON as well as code files such as C++, Java, and Python.
+                  </li><li>Standard text editor features are supported including syntax highlighting, word wrap, themes, and keyboard shortcuts.
+                  </li><li>Keyboard shortcuts are supported; press the "Keyboard" icon in the toolbar to display a list of all keyboard shortcuts.
+                </li></ul>
+              </div>
+
+              <div id="textBlock1" class="textBlock">
+                <h2>Text Editor Toolbar</h2>
+                <ul>
+                  <li>Text Editor has a toolbar that allows you to configure the editor screen according to your preferences.
+                  <img id="textEditorToolbarStartPage" src="./index.html - Text Editor_files/text-editor-toolbar.png" alt="Text Editor Toolbar">
+                  </li><li>The buttons on the toolbar are described below.
+                  <ul>
+                    <li><b>Undo</b> - Undo the last action or text edit
+                    </li><li><b>Redo</b> - Redo the last action or text edit
+                    </li><li><b>Print</b> - Print the current text document
+                    </li><li><b>Word Wrap</b> - Toggle the current word wrap mode. Cycles between word wrap on, word wrap to edge of editor, and word wrap to the print margin, if defined.
+                    </li><li><b>Line Numbers</b> - Toggle whether line numbers are displayed on the side of the editor.
+                    </li><li><b>Print Margin</b> - Toggle whether the print margin is displayed. Cycles between displayed at 80 characters, displayed at 100 characters, and off.
+                    </li><li><b>Tab Mode</b> - Toggle the tab mode. Cycles between hard tabs, soft tabs with 2 spaces, and soft tabs with 4 spaces.
+                    </li><li><b>Whitespace characters</b> - Toggles whether "invisible" whitespace characters are shown, for example, tab markers, spaces between words and carriage returns (line breaks).
+                    </li><li><b>Font size</b> - Cycles through font sizes ranging from 10px font size to 24px font size.
+                    </li><li><b>Theme</b> - Cycles through "light" theme, "dark" theme, and "blue" theme.
+                    </li><li><b>Find and Replace</b> - Finds the specified text on the page, optionally replacing one or more occurrences with a new text value.
+                    </li><li><b>Go to Line</b> - Jumps to the specified line number in the text document.
+                    </li><li><b>Download</b> - Downloads a copy of the text file to your browser.
+                    </li><li><b>Open in Drive</b> - Opens the text file in Google Drive.
+                  </li></ul>
+                </li></ul>
+              </div>
+
+              <div id="footer">
+                <div id="about">
+                  <div id="copyright">Copyright © 2020 Text Editor™ v2.11</div>
+                  <div id="applinks">
+                    <a href="https://texteditor.co/privacy.html" target="_blank">Privacy Policy</a> |
+                    <a href="https://texteditor.co/terms.html" target="_blank">Terms</a> |
+                    <a href="https://texteditor.co/contact.html" target="_blank">Contact</a>
+                  </div>
+                </div> <!-- ENDS ABOUT -->
+              </div> <!-- ENDS FOOTER -->
+
+              <input type="file" id="openLocalFileInputEl" accept=".c,.h,.m,.md,.cc,.cs,.pl,.pm,.rb,.scss,.csv,.txt,.rtf,.htm,.html,.mhtml,.mxml,.ts,.tsx,.js,.css,.scss,.xml,.xsl,.json,.java,.py,.log,.tex,.cls,.java,.cpp,.hpp,.php,.bak,.yaml,.rels,.bsh,.csh,.cyc,.cv,.perl,.ipynb,.bat,.stp,.ini,.inf,.mbox,.msg,.lic,.eml,.text,.latex,.conf,.smi,.sub,.srt,.asc,.lst,.bas,.asp,.aspx,.eg,.manifest,.ascii,.yml,.eng,.xsl,.enc,.ps1,.ino,.url,.vcf,.aux,.toc,.coffee,.rbw,.sass,.scad,.clj,.scala,.textile,.cu,.bib,.rtx,.sql,.pas,.as,.r,.nc,.cnc,.ncc,.tap,.lua,.pb,.pbi,.properties,.cfg,.config,.nxc,.go,.tcl,.cmd,.groovy,.abc,.ahk,.ml,.lisp,.el,.vbs,.f90,.asm,.s,.vb,.vhdl,.xsd,.shtml,.shell,.haml,.rdoc,.ccpp,.less,.jsp,.crd,.kml,.kmz,.svg,.sqf,.sqs,.sqm,.ext,.yml,.bas,.awk,.st,.aiml,.vhd,.j,.ly,.bs2,.tsv,.aspx,.v,.sv,.sdf,.sln,.smi,.mol,.ps1,.pks,.pkb,.vw,.tab,.trg,.seq,.prc,.pls,.plb,.lng,.lst,.m51,.a51,.fs,.patch,.qml,.qrc,.pro,.pri,.afl,.data,.info,.org,.env,.csd,.orc,.sco" hidden="">
+              <a id="downloadAnchorEl" href="https://texteditor.co/" download="" hidden=""></a>
+
+            </div> <!-- ENDS MAIN SCROLLABLE CONTENT -->
+
+            <!-- BEGIN Unsupported Browser DIV -->
+            <div id="unsupportedBrowserContent" class="cardShadow" hidden="">
+              <h2 id="unsupportedBrowserHeading">Unsupported Browser</h2>
+              <div id="unsupportedBrowserText">
+                <p>Our apologies, but Text Editor does not support the Internet Explorer web browser.
+                </p><p>In order to use Text Editor, please use a different web browser.
+              </p></div>
+
+              <div id="downloadWebBrowserText">
+                <p>Text Editor supports the following web browsers, which you can download and install using the links below:
+                </p><ul>
+                  <li>Microsoft Edge - <a target="_blank" href="https://www.microsoft.com/edge">www.microsoft.com/edge</a>
+                  </li><li>Mozilla Firefox - <a target="_blank" href="https://www.mozilla.org/firefox/new/">www.mozilla.org/firefox/new</a>
+                  </li><li>Google Chrome - <a target="_blank" href="https://www.google.com/chrome/">www.google.com/chrome</a>
+                </li></ul>
+              </div>
+            </div> <!-- ENDS Unsupported Browser Div -->
+
+            <!-- BEGIN App Load Failure DIV -->
+            <div id="appLoadErrorContent" class="cardShadow" hidden="">
+              <h2 id="appLoadErrorHeading">Application Load Error</h2>
+              <div id="appLoadErrorInfo">
+                <p>Our apologies, but Text Editor was not able to load.
+                </p><p>Please see the troubleshooting options below.
+              </p></div>
+
+              <div id="appLoadErrorOptions">
+                <ul>
+                  <li>Try reloading the page.</li>
+                  <li>Check your internet connection. Often times, a temporary issue with your internet connection can prevent Text Editor from loading correctly.
+                  </li><li>Try loading Text Editor in an "Incognito" or "Private Browsing" window. This will prevent any add-ons or extensions from running and interfering with the page.
+                  </li><li>Uninstall or disable any unneeded browser extensions that may be present.
+
+                  </li><li>Try using a different web browser:
+                    <ul>
+                      <li>Microsoft Edge - <a target="_blank" href="https://www.microsoft.com/edge">www.microsoft.com/edge</a>
+                      </li><li>Mozilla Firefox - <a target="_blank" href="https://www.mozilla.org/firefox/new/">www.mozilla.org/firefox/new</a>
+                      </li><li>Google Chrome - <a target="_blank" href="https://www.google.com/chrome/">www.google.com/chrome</a>
+                    </li></ul>
+                </li></ul>
+
+                <p>If the above steps do not resolve your issue, please contact Text Editor technical support with the error message below by emailing
+                  <a href="mailto:support@texteditor.co?subject=Text%20Editor%20Error%20Message">support@texteditor.co</a>.
+
+                <!-- Details to be populated dynamically via script -->
+                </p><div id="appLoadErrorDetails">
+                </div>
+
+              </div>
+            </div> <!-- ENDS App Load Error Div -->
+
+          </div> <!-- ENDS MAIN APP -->
+        </div> <!-- ENDS APP CONTENT  -->
+      </div> <!-- ENDS MAIN -->
+    </div>
+  
+
+<ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./index.html - Text Editor_files/ads.html" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins><iframe id="ssIFrame_google" sandbox="allow-scripts allow-same-origin allow-storage-access-by-user-activation" allow="identity-credentials-get" aria-hidden="true" frame-border="0" src="./index.html - Text Editor_files/iframe.html" style="position: absolute; width: 1px; height: 1px; inset: -9999px; display: none;"></iframe><iframe name="googlefcPresent" style="display: none; width: 0px; height: 0px; border: none; z-index: -1000; left: -1000px; top: -1000px;" src="./index.html - Text Editor_files/saved_resource.html"></iframe><ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="reserved"></ins><iframe name="__tcfapiLocator" src="./index.html - Text Editor_files/saved_resource(1).html" style="display: none; width: 0px; height: 0px; border: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="./index.html - Text Editor_files/saved_resource(2).html" style="display: none; width: 0px; height: 0px; border: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="./index.html - Text Editor_files/saved_resource(3).html" style="display: none; width: 0px; height: 0px; border: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe src="./index.html - Text Editor_files/aframe.html" width="0" height="0" style="display: none;"></iframe></body><iframe id="google_esf" name="google_esf" src="./index.html - Text Editor_files/zrt_lookup_fy2021.html" style="display: none;"></iframe><ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="reserved" style="display: none !important;"></ins></html>
